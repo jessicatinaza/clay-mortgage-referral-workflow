@@ -1,6 +1,7 @@
 # Clay Referral Partner Workflow for Mortgage
 
 **Watch the walkthrough:** [Loom video](https://www.loom.com/share/e50b516e17c04e6591b447ff9d46df5d)
+
 **Full write-up (PDF):** [write-up.pdf](write-up.pdf)
 
 ![Pipeline](workflow.png)
