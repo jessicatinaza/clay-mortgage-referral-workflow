@@ -4,6 +4,8 @@
 
 **Full write-up (PDF):** [write-up.pdf](write-up.pdf)
 
+**Update (Dec 17):** Rebuilt the workflow with Clay's Agent and compared the two approaches. See "Comparing with Clay's Agent" in the write-up.
+
 ![Pipeline](workflow.png)
 
 ## Summary
